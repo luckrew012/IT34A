@@ -111,7 +111,7 @@ try {
 
     // 7. Redirect to the dashboard
 
-    header('Location: ' . BASE_URL . '/app/' . $_SESSION['user_role'] . '/index.php');
+    header('Location: ' . BASE_URL . '/apps/' . $_SESSION['user_role'] . '/index.php');
     exit;
 
 } catch (Throwable $e) {
